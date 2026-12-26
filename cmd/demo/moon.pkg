@@ -2,6 +2,4 @@ import {
   "helloxjade/bounty_radar" @radar,
 }
 
-options(
-  "is-main": true,
-)
+pkgtype(kind: "executable")
